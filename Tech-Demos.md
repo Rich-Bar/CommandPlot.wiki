@@ -5,7 +5,7 @@ this Version includes full commandblock support!
 [[/ DOWNLOAD ]/](https://mega.nz/#!RUozWQ7T!ok8Ux-Ngjy3bSdDzpYQjU377D_oGc16CnZHJBjkTxrk)
 
 To run this Plugin simply put it into the plugins folder of your server,
-MAKE SURE you have PLOTSQUARED installed.
+MAKE SURE you have PLOTSQUARED and a PERMISSION plugin wich supports WILDCARDS installed!
  
 1. Start the server and open the config.
 2. Enter your database infos...
